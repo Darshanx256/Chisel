@@ -1,0 +1,32 @@
+# Build artifacts
+/target
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Generated images
+*.csl
+*.qoi
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Benchmark results
+benchmark_results.json
+/tmp/
+
+# Editor swap files
+*.swp
+*.swo
+*~
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Keep the test images in pngs/ folder?
+pngs/
+!pngs/*.png

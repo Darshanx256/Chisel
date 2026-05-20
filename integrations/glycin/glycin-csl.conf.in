@@ -1,0 +1,7 @@
+[loader:image/x-csl]
+Exec = @EXEC@
+
+# Optional metadata for other tools that parse these keys.
+Extension = csl
+# Magic: offset 0 = "CSL" (0x43 0x53 0x4C), offset 3 = version 0x11
+Identifiers = 0:CSL,3:\x11;

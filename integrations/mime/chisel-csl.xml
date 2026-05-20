@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="image/x-csl">
+    <comment>CHISEL CSL image</comment>
+    <glob pattern="*.csl"/>
+    <magic priority="80">
+      <match type="string" offset="0" value="CSL"/>
+      <match type="byte" offset="3" value="0x11"/>
+    </magic>
+  </mime-type>
+</mime-info>

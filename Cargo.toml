@@ -1,0 +1,25 @@
+[package]
+name = "chisel"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = []
+glycin-loader = ["dep:glycin-utils"]
+
+[[bin]]
+name = "glycin-csl"
+path = "src/bin/glycin-csl.rs"
+required-features = ["glycin-loader"]
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+glycin-utils = { version = "4.1", features = ["loader-utils"], optional = true }
+image = { version = "0.25", default-features = true, features = ["jpeg", "png", "qoi"] }
+minifb = "0.27"
+indicatif = "0.17"
+thiserror = "2.0"
+
+[dev-dependencies]
+rand = "0.8"
